@@ -9,7 +9,7 @@ hoehe, breite, _ = bild.shape
 bild_norm = bild / 255.0
 pixel = bild_norm.reshape(-1, 3)
 
-# Aufgabe 2: Original und Farbreduktion vergleichen
+# Aufgabe 2: Farbreduktion mit K-Means
 teamnummer = 8
 print("scikit-learn-Version:", sklearn.__version__)
 
